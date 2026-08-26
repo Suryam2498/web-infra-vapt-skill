@@ -1,15 +1,15 @@
 ---
 name: FG VAPT Security Scanner
-description: Run 110 web application security scans — OWASP Top 10, XSS, SQLi, LFI, NoSQLi, Auth Matrix, IDOR, 403 Bypass, Gemini AI scan, and more — against any target using the FG Security REST API at localhost:3337.
+description: FG VAPT gives your AI agent 110 security scan tools — OWASP Top 10, XSS, SQLi, NoSQLi, LFI, IDOR, 403 Bypass, 3-role Auth Matrix, Gemini AI scan, security header scoring, 2FA bypass, and more. One POST request. Structured JSON threats back.
 version: 1.0.0
 author: Suryam2498
 license: MIT
 tags: [vapt, security, owasp, penetration-testing, vulnerability-scanning, xss, sqli, lfi, nosql, auth-matrix, idor, gemini-ai, security-headers, api-security, flask]
-testingTypes: [security]
-frameworks: [pytest, requests, flask]
-languages: [python]
-domains: [web, api]
-agents: [claude-code, cursor, github-copilot, cline, continue]
+testingTypes: [security, api, performance]
+frameworks: [pytest, requests, flask, owasp-zap]
+languages: [python, javascript]
+domains: [web, api, mobile]
+agents: [claude-code, cursor, github-copilot, windsurf, cline, continue, aider, zed, codex-cli, bolt, lovable, v0, devin, cody, tabnine, replit, amazon-q, jetbrains-ai, gemini-code-assist, supermaven, amp, gitpod, void, pear, melty]
 ---
 
 # FG VAPT Security Scanner Skill
