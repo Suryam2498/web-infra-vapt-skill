@@ -1,6 +1,6 @@
 # FG VAPT Security Scanner
 
-**113 web, API and mobile (APK/IPA) security scan tools in a single REST API — built for AI coding agents.**
+**115 web, API, mobile (APK/IPA) and internal AD/SMB security scan tools in a single REST API — built for AI coding agents.**
 
 Install this skill into Claude Code, Cursor, Copilot, or any AI agent and it instantly knows how to run professional-grade vulnerability assessments, parse structured threat findings, and export PDF/DOCX reports — all with a single `POST /scan` call.
 

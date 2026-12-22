@@ -1,7 +1,7 @@
 ---
-name: Security - VAPT 100+ Tools
-description: FG VAPT gives your AI agent 113 security scan tools — OWASP Top 10, XSS, SQLi, NoSQLi, LFI, IDOR, 403 Bypass, 3-role Auth Matrix, AI scan, header scoring, 2FA bypass, and mobile APK/IPA static analysis. One POST request. Structured JSON threats back.
-version: 1.1.0
+name: Security - VAPT 100 and More Tools
+description: FG VAPT gives your AI agent 115 security scan tools — OWASP Top 10, XSS, SQLi, NoSQLi, LFI, IDOR, 403 Bypass, 3-role Auth Matrix, AI scan, header scoring, 2FA bypass, mobile APK/IPA analysis, and internal AD/SMB checks. One POST request. Structured JSON threats back.
+version: 1.2.0
 author: Suryam2498
 license: MIT
 tags: [vapt, security, owasp, penetration-testing, xss, sqli, lfi, nosql, auth-matrix, idor, gemini-ai, security-headers, api-security]
@@ -44,7 +44,13 @@ Content-Type: application/json
 
 ---
 
-## 113 Scan Tools
+## 115 Scan Tools
+
+### Internal network / Active Directory (NEW v1.2)
+`ad_discovery` — DC fingerprint (88/389/445...), anonymous LDAP rootDSE, LDAP without LDAPS, WinRM HTTP, RDP, DC SMB signing/SMBv1
+`ad_smb_security` — SMBv1 enabled + SMB signing not required (NTLM relay targets); one host or private CIDR up to /24 (public ranges refused)
+
+Detection only, no exploitation. Scan only networks you are authorized to assess.
 
 ### Mobile (NEW v1.1)
 `mobile_apk_static` — Android APK: manifest flags (debuggable, allowBackup, cleartext), dangerous permissions, exported components, hardcoded secrets/URLs, signing
